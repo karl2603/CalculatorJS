@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calc.css">
+    <link rel="icon" href="images/calculator-2017-10-10.webp">
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+     <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+</head>
+
+<body>
+    <form class="calc">
+        <input type="text" class="input">
+        <div class="calcrow">
+            <button onclick="numop('%')" type="button" class="btn opbtn">%</button>
+            <button onclick="c()" type="button" class="btn cbtn">C</button>
+            <button onclick="del()" type="button" class="btn delbtn">DEL</button>
+            <button onclick="numop('/')" type="button" class="btn opbtn">/</button>
+        </div>
+        <div class="calcrow">
+            <button onclick="numop('1')" type="button" class="btn">1</button>
+            <button onclick="numop('2')" type="button" class="btn">2</button>
+            <button onclick="numop('3')" type="button" class="btn">3</button>
+            <button onclick="numop('+')" type="button" class="btn opbtn">+</button>
+        </div>
+        <div class="calcrow">
+            <button onclick="numop('4')" type="button" class="btn">4</button>
+            <button onclick="numop('5')" type="button" class="btn">5</button>
+            <button onclick="numop('6')" type="button" class="btn">6</button>
+            <button onclick="numop('-')" type="button" class="btn opbtn">-</button>
+        </div>
+        <div class="calcrow">
+            <button onclick="numop('7')" type="button" class="btn">7</button>
+            <button onclick="numop('8')" type="button" class="btn">8</button>
+            <button onclick="numop('9')" type="button" class="btn">9</button>
+            <button onclick="numop('*')" type="button" class="btn opbtn">*</button>
+        </div>
+        <div class="calcrow">
+            <button onclick="numop('00')" type="button" class="btn">00</button>
+            <button onclick="numop('0')" type="button" class="btn">0</button>
+            <button onclick="numop('.')" type="button" class="btn">.</button>
+            <button onclick="ans()" type="button" class="btn eqaulbtn">=</button>
+        </div>
+    </form>
+</body>
+<script src="cal.js"></script>
+</html>

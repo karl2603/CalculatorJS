@@ -1,0 +1,114 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    overflow-y: hidden;
+}
+
+body {
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    height: 100vh;
+}
+
+.calc {
+    width: 25vw;
+    height: 60vh;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 35px 15px 15px 15px;
+    margin: auto;
+    margin-top: 150px;
+    display: grid;
+    gap: 5px;
+}
+
+.calcrow {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.btn {
+    width: 25%;
+    font-size: 25px;
+    background-color: #f2f2f2;
+    color: #111;
+    border: none;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: #e5e5e5;
+}
+
+.btn:active {
+    background-color: #dcdcdc;
+    transform: scale(0.96);
+}
+
+.opbtn {
+    background-color: #dcdcdc;
+    color: #000;
+}
+
+.opbtn:hover {
+    background-color: #cfcfcf;
+}
+
+.opbtn:active {
+    background-color: #bfbfbf;
+    transform: scale(0.96);
+}
+
+.eqaulbtn {
+    background-color: #0ea5e9;
+    /* Sky-500 */
+    color: white;
+}
+
+.eqaulbtn:hover {
+    background-color: #0284c7;
+}
+
+.eqaulbtn:active {
+    background-color: #0369a1;
+    transform: scale(0.96);
+}
+
+.cbtn {
+    background-color: #ef4444;
+    /* soft red */
+    color: white;
+}
+
+.cbtn:hover {
+    background-color: #dc2626;
+}
+
+.cbtn:active {
+    background-color: #b91c1c;
+    transform: scale(0.96);
+}
+
+.delbtn {
+    background-color: #e0e0e0;
+    color: #222;
+}
+
+.delbtn:hover {
+    background-color: #cccccc;
+}
+
+.delbtn:active {
+    background-color: #bfbfbf;
+    transform: scale(0.96);
+}
+
+input {
+    width: 95%;
+    font-size: 35px;
+    text-align: end;
+    outline: none;
+    margin-bottom: 8px;
+    padding-right: 15px;
+}
